@@ -14,6 +14,4 @@ A portable AI skill for planning and finishing 60-second Roblox stories. Pick a 
 
 After choosing, ask for a timed shot list and continuity sheet. See [the setup guide](SETUP.md) for Studio, export and troubleshooting. See [the sample episode](skills/reelblox/examples.md) for an example.
 
-## Credits
 
-Inspired by [playlikemen's Roblox Reels](https://github.com/playlikemen/roblox-reels-skill). This package contains independently written instructions and tools. It does not bundle the upstream skill, voice models, recordings or Roblox assets. Independent project, unaffiliated with Roblox.
