@@ -1,0 +1,7 @@
+{
+  "$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name":"reelblox",
+  "version":"0.1.0",
+  "description":"Plan, direct and finish vertical Roblox stories with a reusable V3 production preset.",
+  "author":{"name":"ReelBlox contributors"}
+}

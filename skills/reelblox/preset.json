@@ -1,0 +1,13 @@
+{
+  "style":"V3",
+  "seconds":60,
+  "width":1080,
+  "height":1920,
+  "fps":30,
+  "concepts":5,
+  "approval_before_render":true,
+  "paid_fallback":false,
+  "voice":{"mode":"supplied mix or user-configured free TTS","pitch":1,"speed":1},
+  "captions":{"font":"Arial","size":72,"outline":6,"bottom":405,"words_per_group":4,"active":"#FFDE36"},
+  "beats":[[0,2,"visual hook"],[2,10,"relationship"],[10,22,"first complication"],[22,37,"escalation"],[37,50,"choice"],[50,57,"reveal"],[57,60,"reaction"]]
+}
